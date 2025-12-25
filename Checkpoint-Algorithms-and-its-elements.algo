@@ -1,0 +1,24 @@
+ALGORITHM checkpoint
+VAR
+    c: caracter
+    length, words,vowels : INTEGER
+BEGIN
+    length := 0
+    words := 1
+    vowels := 0
+    REPEAT
+        READ(c)
+        WHILE c <> '.' DO
+            IF c = ' ' THEN
+                words := words + 1
+            ENDIF
+            IF (c = 'a') OR (c = 'e') OR (c = 'i') OR (c = 'o') OR (c = 'u') OR (c = 'A') OR (c = 'E') OR (c = 'I') OR (c = 'O') OR (c = 'U') THEN
+                vowels := vowels + 1
+            ENDIF
+        ENDWHILE
+        length := length + 1    
+    UNTIL (c = '.')
+    PRINT("Length: ", length)
+    PRINT("Words: ", words)
+    PRINT("Vowels: ", vowels)
+END
